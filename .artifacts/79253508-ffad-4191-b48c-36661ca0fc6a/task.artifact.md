@@ -1,5 +1,2 @@
-- [x] Update `ios/sprint_check.podspec` platform version to 16.0
-- [x] Update `example/ios/Podfile` platform and deployment target to 16.0
-- [x] Update `example/ios/Runner.xcodeproj/project.pbxproj` deployment targets to 16.0
-- [x] Run `pod install` (used `pod update` to refresh lock file) in `example/ios`
-- [x] Verify build with `flutter build ios --no-codesign`
+- `[x]` Modify `macos/sprint_check/Package.swift` to use `sprint-check` as the product name.
+- `[x]` Verify the change by checking consistency with iOS configuration.

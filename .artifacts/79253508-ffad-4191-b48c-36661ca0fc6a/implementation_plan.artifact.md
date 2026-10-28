@@ -1,25 +1,18 @@
-# Implementation Plan - Fix CocoaPods Deployment Target Conflict
+# Implementation Plan - Fix Swift Package Manager Product Name Mismatch
 
-Update the iOS deployment target to resolve the conflict where `FaceCoreBasic` 8.3.2550 requires a higher version than the current 15.5.
+The error message `product 'sprint-check' ... not found in package 'sprint_check'` indicates that the Flutter generated build system expects a product named `sprint-check` (hyphenated), but the `Package.swift` file for macOS is currently using `sprint_check` (underscore).
 
 ## Proposed Changes
 
-### [sprint_check] iOS Metadata
+### [macos] Swift Package Manager Configuration
 
-#### [MODIFY] [sprint_check.podspec](file:///Users/macbook/StudioProjects/sprint_check/ios/sprint_check.podspec)
-- Bump minimum iOS platform version to `16.0`.
-
-### [example] iOS Configuration
-
-#### [MODIFY] [Podfile](file:///Users/macbook/StudioProjects/sprint_check/example/ios/Podfile)
-- Update `platform :ios, '15.5'` to `'16.0'`.
-- Update `config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.5'` to `'16.0'`.
-
-#### [MODIFY] [project.pbxproj](file:///Users/macbook/StudioProjects/sprint_check/example/ios/Runner.xcodeproj/project.pbxproj)
-- Update all occurrences of `IPHONEOS_DEPLOYMENT_TARGET = 15.5` to `16.0`.
+#### [MODIFY] [macos/sprint_check/Package.swift](file:///Users/macbook/StudioProjects/sprint_check/macos/sprint_check/Package.swift)
+- Change the library product name from `sprint_check` to `sprint-check`.
 
 ## Verification Plan
 
 ### Automated Tests
-- Run `pod install` in `example/ios` to verify that the conflict is resolved.
-- Run `flutter build ios --no-codesign` in `example` to verify the build.
+- Run `flutter build macos` (if possible in the environment, otherwise ask the user to run it).
+
+### Manual Verification
+- Verify that both `ios/sprint_check/Package.swift` and `macos/sprint_check/Package.swift` have consistent product naming (`sprint-check`).

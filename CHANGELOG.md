@@ -81,3 +81,9 @@
 * Bumped iOS deployment target to 16.0 to resolve Regula FaceSDK CocoaPods conflict
 * Updated native iOS dependencies and fixed version mismatches
 
+## 0.2.3
+* Migrated face detection to `sprintliveness` plugin
+* Removed `google_mlkit_face_detection` dependency
+* Upgraded core package dependencies (`camera`, `dio`, `permission_handler`, `image_cropper`, `image`)
+* Fixed iOS simulator compilation and module linking
+

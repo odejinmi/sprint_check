@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:google_mlkit_face_detection/google_mlkit_face_detection.dart';
+// import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 
 import '../models/id_card_info.dart';
 import 'newcaptureidcard.dart';
@@ -223,8 +223,7 @@ class _IdcardpageState extends State<Idcardpage> {
                       stage = 1;
                     });
                     timercount();
-                    final inputImage = InputImage.fromFilePath(_image!);
-                    idcardinfo = await IDCardParser.extractInfoFromImage(inputImage,widget.idcard['name']);
+                    idcardinfo = await IDCardParser.extractInfoFromImage(_image!,widget.idcard['name']);
                     // idnameController.text = "${info.firstName} ${info.lastName}";
                     // idnumberController.text = "${info.idNumber}";
                     // dobController.text = "${info.dateOfBirth}";

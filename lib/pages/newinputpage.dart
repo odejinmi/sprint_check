@@ -179,6 +179,7 @@ class _NewinputpageState extends State<Newinputpage> {
     var result = await Diorequest().post(checmethod.toLowerCase(), body, widget.publicKey, widget.secretKey);
     timer?.cancel();
     if (!mounted) return;
+    dev.log("result.toString()");
     dev.log(result.toString());
     setState(() {
 
@@ -209,11 +210,16 @@ class _NewinputpageState extends State<Newinputpage> {
         if (pickedFile?.exception != null) {
           message = pickedFile!.exception!.message;
         }
-        if (context.mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            SnackBar(content: Text(message)),
-          );
-        }
+        widget.onResponse({
+          "bvnimage": bvnimage,
+          "reference": reference,
+          "number": bvnController.text,
+          "procced": procced,
+          "message": message,
+          "score": 0.0,
+          "enrollmentdata": enrollmentdata,
+          "base64Image": null
+        });
       }
     } else {
       message = result["message"];

@@ -27,8 +27,8 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-    <string>We need camera access for face liveness detection.</string>
-    <key>UIApplicationSceneManifest</key>
+	<string>We need camera access for face liveness detection.</string>
+	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<false/>

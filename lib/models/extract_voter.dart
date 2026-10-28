@@ -93,7 +93,7 @@ class ExtractVoter {
       middleName: middleName,
       dateOfBirth: dob,
       idNumber: idNumber,
-      extracteddetails: extractedDetails,
+      // extracteddetails: extractedDetails,
     );
   }
 }

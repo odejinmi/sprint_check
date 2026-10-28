@@ -168,7 +168,7 @@ class _MypageState extends State<Mypage1> {
                     context,
                     CheckoutMethod.facial,
                     identifierController.text,
-                    reference: "ghjgsdjsdj2"
+                    reference: "ghjgsdjsdj2sd"
                   );
                   showresult("response for the sdk: $response");
                   dev.log("response for the sdk: $response");
