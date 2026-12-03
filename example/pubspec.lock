@@ -619,16 +619,18 @@ packages:
   sprintfacedetection:
     dependency: "direct overridden"
     description:
-      path: "../../sprintfacedetection"
-      relative: true
-    source: path
-    version: "0.1.0"
+      name: sprintfacedetection
+      sha256: c7f95182b421e0308d4f005188425b0443038c03c55d8e9e581ba7a6e942be27
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.2"
   sprintliveness:
     dependency: "direct overridden"
     description:
-      path: "../../sprintliveness"
-      relative: true
-    source: path
+      name: sprintliveness
+      sha256: "209a4bc27f754b1dd34ecde5bab72a929fc656ee940eac8144d768028367fe49"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.2.1"
   sprintocr:
     dependency: transitive
