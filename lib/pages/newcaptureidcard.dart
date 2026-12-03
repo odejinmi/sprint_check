@@ -1,4 +1,4 @@
-import 'package:camera/camera.dart';
+import 'package:sprintcamera/sprintcamera.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:image_cropper/image_cropper.dart';
@@ -12,8 +12,8 @@ class Newcaptureidcard extends StatefulWidget {
 }
 
 class _NewcaptureidcardState extends State<Newcaptureidcard> {
-  CameraController? cameracontroller;
-  List<CameraDescription> cameras = [];
+  SprintCameraController? cameracontroller;
+  List<SprintCameraDescription> cameras = [];
   final GlobalKey frameKey = GlobalKey();
   final GlobalKey previewKey = GlobalKey();
 
@@ -43,9 +43,9 @@ class _NewcaptureidcardState extends State<Newcaptureidcard> {
     availableCameras().then((camera) {
       cameras = camera;
       if (cameras.isNotEmpty) {
-        cameracontroller = CameraController(
+        cameracontroller = SprintCameraController(
           cameras[0],
-          ResolutionPreset.high,
+          SprintResolutionPreset.high,
         );
         cameracontroller!.initialize().then((_) {
           if (mounted) {

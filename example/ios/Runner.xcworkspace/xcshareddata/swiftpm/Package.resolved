@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/FaceCoreBasic-Swift-Package",
       "state" : {
-        "revision" : "7847cab1dafdcf97ad673dd8793e14125942a245",
-        "version" : "8.4.2746"
+        "revision" : "3ab5fd95f84e14925aad997b7472d09ef1072925",
+        "version" : "8.5.2926"
       }
     },
     {
@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/FaceSDK-Swift-Package",
       "state" : {
-        "revision" : "2c7933c7d163bd980a07425b00668face88f7145",
-        "version" : "8.4.5062"
+        "revision" : "55277cc9a6fb635a8339379b90307190066905ad",
+        "version" : "8.5.5401"
       }
     },
     {
@@ -23,8 +23,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/regulaforensics/RegulaCommon-Swift-Package.git",
       "state" : {
-        "revision" : "419d58108801222fc84434f6aae30486749a1e61",
-        "version" : "9.9.2925"
+        "revision" : "3fa265312cd2c3a2afeb79e73e2bcbcd69f8be8f",
+        "version" : "9.10.3090"
       }
     },
     {

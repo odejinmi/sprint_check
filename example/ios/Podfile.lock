@@ -1,32 +1,26 @@
 PODS:
   - Flutter (1.0.0)
-  - sprintfacedetection (0.1.0):
-    - Flutter
-  - sprintliveness (0.0.1):
+  - sprintcamera (0.0.1):
     - Flutter
   - sprintocr (0.1.0):
     - Flutter
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
-  - sprintfacedetection (from `.symlinks/plugins/sprintfacedetection/ios`)
-  - sprintliveness (from `.symlinks/plugins/sprintliveness/ios`)
+  - sprintcamera (from `.symlinks/plugins/sprintcamera/ios`)
   - sprintocr (from `.symlinks/plugins/sprintocr/ios`)
 
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
-  sprintfacedetection:
-    :path: ".symlinks/plugins/sprintfacedetection/ios"
-  sprintliveness:
-    :path: ".symlinks/plugins/sprintliveness/ios"
+  sprintcamera:
+    :path: ".symlinks/plugins/sprintcamera/ios"
   sprintocr:
     :path: ".symlinks/plugins/sprintocr/ios"
 
 SPEC CHECKSUMS:
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
-  sprintfacedetection: f8daeb3434b93fe550d93ab1f827aeebe3f95491
-  sprintliveness: dcf6c11df8c5041baf6db9100a01610ab9533b56
+  sprintcamera: 0c087e64d2f1067caaad653b7c6a05c8e72693ee
   sprintocr: 3243782ad8afe73458bb5d13533a3702d281ca07
 
 PODFILE CHECKSUM: 295bf34c63d503d79df4afd9365752150653ffb0

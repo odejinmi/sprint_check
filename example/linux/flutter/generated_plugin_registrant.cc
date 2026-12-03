@@ -6,16 +6,13 @@
 
 #include "generated_plugin_registrant.h"
 
-#include <sprint_check/sprint_check_plugin.h>
 #include <sprintcamera/sprintcamera_plugin.h>
 #include <sprintfacedetection/sprintfacedetection_plugin.h>
 #include <sprintliveness/sprintliveness_plugin.h>
 #include <sprintocr/sprint_ocr_plugin.h>
+#include <sprint_check/sprint_check_plugin.h>
 
 void fl_register_plugins(FlPluginRegistry* registry) {
-  g_autoptr(FlPluginRegistrar) sprint_check_registrar =
-      fl_plugin_registry_get_registrar_for_plugin(registry, "SprintCheckPlugin");
-  sprint_check_plugin_register_with_registrar(sprint_check_registrar);
   g_autoptr(FlPluginRegistrar) sprintcamera_registrar =
       fl_plugin_registry_get_registrar_for_plugin(registry, "SprintcameraPlugin");
   sprintcamera_plugin_register_with_registrar(sprintcamera_registrar);
@@ -28,4 +25,7 @@ void fl_register_plugins(FlPluginRegistry* registry) {
   g_autoptr(FlPluginRegistrar) sprintocr_registrar =
       fl_plugin_registry_get_registrar_for_plugin(registry, "SprintOcrPlugin");
   sprint_ocr_plugin_register_with_registrar(sprintocr_registrar);
+  g_autoptr(FlPluginRegistrar) sprint_check_registrar =
+      fl_plugin_registry_get_registrar_for_plugin(registry, "SprintCheckPlugin");
+  sprint_check_plugin_register_with_registrar(sprint_check_registrar);
 }
