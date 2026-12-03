@@ -87,3 +87,7 @@
 * Upgraded core package dependencies (`camera`, `dio`, `permission_handler`, `image_cropper`, `image`)
 * Fixed iOS simulator compilation and module linking
 
+## 0.2.4
+* General bug fixes and stability improvements
+* Updated package configuration and example setup for pub.dev publishing
+
