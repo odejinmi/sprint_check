@@ -5,10 +5,16 @@
 import FlutterMacOS
 import Foundation
 
-import sprintliveness
 import sprint_check
+import sprintcamera
+import sprintfacedetection
+import sprintliveness
+import sprintocr
 
 func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
-  SprintlivenessPlugin.register(with: registry.registrar(forPlugin: "SprintlivenessPlugin"))
   SprintCheckPlugin.register(with: registry.registrar(forPlugin: "SprintCheckPlugin"))
+  SprintcameraPlugin.register(with: registry.registrar(forPlugin: "SprintcameraPlugin"))
+  SprintfacedetectionPlugin.register(with: registry.registrar(forPlugin: "SprintfacedetectionPlugin"))
+  SprintlivenessPlugin.register(with: registry.registrar(forPlugin: "SprintlivenessPlugin"))
+  SprintOcrPlugin.register(with: registry.registrar(forPlugin: "SprintOcrPlugin"))
 }

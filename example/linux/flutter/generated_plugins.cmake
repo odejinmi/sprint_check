@@ -3,8 +3,11 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
-  sprintliveness
   sprint_check
+  sprintcamera
+  sprintfacedetection
+  sprintliveness
+  sprintocr
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

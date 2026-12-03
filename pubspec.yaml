@@ -15,20 +15,20 @@ dependencies:
   web: ^1.1.2
   plugin_platform_interface: ^2.1.8
 
-  flutter_face_api: ^8.4.1655
-  flutter_face_core_basic: ^8.4.761
+  flutter_face_api: ^8.5.1838
+  flutter_face_core_basic: ^8.5.830
   intl: ^0.20.3
   dio: ^5.11.1
   crypto: ^3.0.8
   camera: ^0.12.2
   image: ^4.12.0 # Added for image processing
   path_provider: ^2.1.6
-  image_cropper: ^13.0.0
-  sprintfacedetection: ^0.1.0
+  image_cropper: ^14.0.0
+  sprintfacedetection: ^0.1.1
 #    path: ../sprintliveness
   sprintliveness: ^0.2.0
 #    path: ../sprintliveness
-  sprintocr: ^0.1.0
+  sprintocr: ^0.2.0
 #    path: ../sprintocr
   permission_handler: ^13.0.2
 

@@ -191,18 +191,18 @@ packages:
     dependency: transitive
     description:
       name: flutter_face_api
-      sha256: e703d9fe84948b4dc9971d1d618d377a865541e58f33b39cd831b50a2694f6df
+      sha256: "78bca528ae9404e2a51dfe555ca376346027073943169c49a6d4177a818ea52a"
       url: "https://pub.dev"
     source: hosted
-    version: "8.4.1655"
+    version: "8.5.1838"
   flutter_face_core_basic:
     dependency: transitive
     description:
       name: flutter_face_core_basic
-      sha256: "7b3a4bbc38858bb44b648fae2d2c43769a44c59ea6cd25ddcfd397e1fb26825b"
+      sha256: fc6922cdc4fbce9657ef9e6968149870a2ca2fb7a7c9fc94d174136714772377
       url: "https://pub.dev"
     source: hosted
-    version: "8.4.761"
+    version: "8.5.830"
   flutter_lints:
     dependency: "direct dev"
     description:
@@ -275,10 +275,10 @@ packages:
     dependency: transitive
     description:
       name: image_cropper
-      sha256: "4fb175bb30130389331a406da82e5c9bd31a866585cbb1e11e6e21a7e24b0ef2"
+      sha256: "05775380c8414991314738319658badfb31f565419ee4c30245f24e28c90e8d4"
       url: "https://pub.dev"
     source: hosted
-    version: "13.0.0"
+    version: "14.0.0"
   image_cropper_for_web:
     dependency: transitive
     description:
@@ -364,14 +364,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
-  listen:
-    dependency: transitive
-    description:
-      name: listen
-      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.1"
   logging:
     dependency: transitive
     description:
@@ -608,14 +600,22 @@ packages:
       relative: true
     source: path
     version: "0.2.3"
+  sprintcamera:
+    dependency: transitive
+    description:
+      name: sprintcamera
+      sha256: "540ead5fdba86a40d3f810e1b9433f16bd68d8608956a833105c967996d2dd68"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.0.2"
   sprintfacedetection:
     dependency: transitive
     description:
       name: sprintfacedetection
-      sha256: d4cfc59a5fe31a7ceb32c201a8a38c123a1ef25b4c2ec9692f49b0b0e10a8ba2
+      sha256: e6d828b137591660502c0294a40b9eff2ea02e04b722368bdd8ad5affc946547
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.0"
+    version: "0.1.1"
   sprintliveness:
     dependency: transitive
     description:
@@ -628,10 +628,10 @@ packages:
     dependency: transitive
     description:
       name: sprintocr
-      sha256: "3cbb1491c43ac3b4cb032f679d19e6b8e9855c2b4c7cbdf2af3689536a0c38b8"
+      sha256: "85b2403c2f918f2bb22a07e4dfaef209abd91c42ac24f38bb709666844156375"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.0"
+    version: "0.2.0"
   stack_trace:
     dependency: transitive
     description:
@@ -684,10 +684,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
+      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.14"
+    version: "0.7.12"
   typed_data:
     dependency: transitive
     description:
@@ -745,5 +745,5 @@ packages:
     source: hosted
     version: "3.1.3"
 sdks:
-  dart: ">=3.13.0 <4.0.0"
+  dart: ">=3.13.7 <4.0.0"
   flutter: ">=3.47.0"
