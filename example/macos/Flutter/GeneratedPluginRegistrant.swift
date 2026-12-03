@@ -5,10 +5,10 @@
 import FlutterMacOS
 import Foundation
 
-import sprint_check
 import sprintliveness
+import sprint_check
 
 func RegisterGeneratedPlugins(registry: FlutterPluginRegistry) {
-  SprintCheckPlugin.register(with: registry.registrar(forPlugin: "SprintCheckPlugin"))
   SprintlivenessPlugin.register(with: registry.registrar(forPlugin: "SprintlivenessPlugin"))
+  SprintCheckPlugin.register(with: registry.registrar(forPlugin: "SprintCheckPlugin"))
 }

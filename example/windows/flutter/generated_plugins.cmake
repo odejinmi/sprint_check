@@ -4,8 +4,8 @@
 
 list(APPEND FLUTTER_PLUGIN_LIST
   permission_handler_windows
-  sprint_check
   sprintliveness
+  sprint_check
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

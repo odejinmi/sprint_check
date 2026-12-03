@@ -1,0 +1,41 @@
+{
+  "pins" : [
+    {
+      "identity" : "facecorebasic-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/regulaforensics/FaceCoreBasic-Swift-Package",
+      "state" : {
+        "revision" : "7847cab1dafdcf97ad673dd8793e14125942a245",
+        "version" : "8.4.2746"
+      }
+    },
+    {
+      "identity" : "facesdk-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/regulaforensics/FaceSDK-Swift-Package",
+      "state" : {
+        "revision" : "2c7933c7d163bd980a07425b00668face88f7145",
+        "version" : "8.4.5062"
+      }
+    },
+    {
+      "identity" : "regulacommon-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/regulaforensics/RegulaCommon-Swift-Package.git",
+      "state" : {
+        "revision" : "419d58108801222fc84434f6aae30486749a1e61",
+        "version" : "9.9.2925"
+      }
+    },
+    {
+      "identity" : "tocropviewcontroller",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TimOliver/TOCropViewController.git",
+      "state" : {
+        "revision" : "ed49bd95ed34debf02968fe1ec0d9bdb3577ba93",
+        "version" : "3.3.0"
+      }
+    }
+  ],
+  "version" : 2
+}

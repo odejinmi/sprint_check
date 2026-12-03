@@ -11,9 +11,9 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
 
   @override
   Widget build(BuildContext context) {
-    return PopScope(
+    return PopScope<Object?>(
       canPop: false,
-      onPopInvokedWithResult: (didPop, result) async {
+      onPopInvokedWithResult: (bool didPop, Object? result) async {
         if (didPop) return;
         final bool shouldPop = await _onWillPop();
         if (shouldPop && context.mounted) {
@@ -40,6 +40,7 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
 
     bool exit = await showModalBottomSheet<bool>(
         context: context,
+        useRootNavigator: true,
         builder: (context) {
           return SafeArea(
             child: Container(
@@ -90,7 +91,7 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
                   ),
                   InkWell(
                     onTap: () {
-                      Navigator.pop(context, false);
+                      Navigator.of(context, rootNavigator: true).pop(false);
                     },
                     child: Container(
                       height: 47,
@@ -118,7 +119,7 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
                   ),
                   InkWell(
                     onTap: () {
-                      Navigator.pop(context, true);
+                      Navigator.of(context, rootNavigator: true).pop(true);
                     },
                     child: Container(
                       width: double.infinity,

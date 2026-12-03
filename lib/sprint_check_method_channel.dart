@@ -109,12 +109,12 @@ class MethodChannelSprintCheck extends SprintCheckPlatform {
     charge.nin = nin;
     charge.reference = reference;
     // dev.log("identifier: $identifier, bvn: $bvn, nin: $nin");
-    CheckoutResponse? response = await showDialog(
+    CheckoutResponse? response = await showDialog<CheckoutResponse>(
       barrierDismissible: false,
       context: context,
       builder: (BuildContext context) => CheckoutWidget(charge: charge, publicKey: _publicKey , secretKey: _secretKey, method: checkoutmethod,),
     );
-    return response!;
+    return response ?? CheckoutResponse.defaults();
   }
 }
 

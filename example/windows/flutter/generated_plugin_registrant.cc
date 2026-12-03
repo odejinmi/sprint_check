@@ -7,14 +7,14 @@
 #include "generated_plugin_registrant.h"
 
 #include <permission_handler_windows/permission_handler_windows_plugin.h>
-#include <sprint_check/sprint_check_plugin_c_api.h>
 #include <sprintliveness/sprintliveness_plugin_c_api.h>
+#include <sprint_check/sprint_check_plugin_c_api.h>
 
 void RegisterPlugins(flutter::PluginRegistry* registry) {
   PermissionHandlerWindowsPluginRegisterWithRegistrar(
       registry->GetRegistrarForPlugin("PermissionHandlerWindowsPlugin"));
-  SprintCheckPluginCApiRegisterWithRegistrar(
-      registry->GetRegistrarForPlugin("SprintCheckPluginCApi"));
   SprintlivenessPluginCApiRegisterWithRegistrar(
       registry->GetRegistrarForPlugin("SprintlivenessPluginCApi"));
+  SprintCheckPluginCApiRegisterWithRegistrar(
+      registry->GetRegistrarForPlugin("SprintCheckPluginCApi"));
 }
