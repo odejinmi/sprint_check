@@ -34,10 +34,10 @@ dependencies:
     sdk: flutter
 
 dependency_overrides:
-  sprintliveness:
-    path: ../../sprintliveness
-  sprintfacedetection:
-    path: ../../sprintfacedetection
+  sprintliveness: ^0.2.1
+#    path: ../../sprintliveness
+  sprintfacedetection: ^0.1.2
+#    path: ../../sprintfacedetection
 
 dev_dependencies:
   flutter_test:

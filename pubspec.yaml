@@ -24,7 +24,7 @@ dependencies:
   image: ^4.12.0 # Added for image processing
   path_provider: ^2.1.6
   image_cropper: ^14.0.0
-  sprintfacedetection: ^0.1.1
+  sprintfacedetection: ^0.1.2
   sprintliveness: ^0.2.1
   sprintocr: ^0.2.0
   permission_handler: ^13.0.2
