@@ -91,3 +91,9 @@
 * General bug fixes and stability improvements
 * Updated package configuration and example setup for pub.dev publishing
 
+## 0.2.5
+* Native face detection and OCR plugin integration improvements
+* Added explicit PopScope type handling to prevent gesture pop type mismatches
+* Updated dependency constraints (`sprintfacedetection`, `flutter_face_api`, `permission_handler`)
+* General stability and performance fixes
+
