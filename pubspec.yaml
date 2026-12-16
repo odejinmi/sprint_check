@@ -1,6 +1,6 @@
 name: sprint_check
 description: "Flutter plugin for BVN and NIN Verification with Picture. Fully supports Android, iOS, Web, Linux, macOS, and Windows platforms."
-version: 0.2.5
+version: 0.2.6
 homepage: https://sprintcheck.megasprintlimited.com.ng/
 
 environment:
@@ -21,7 +21,7 @@ dependencies:
   dio: ^5.11.1
   crypto: ^3.0.8
   sprintcamera: ^0.0.2
-  image: ^4.12.0 # Added for image processing
+  image: ^4.13.1 # Added for image processing
   path_provider: ^2.1.6
   image_cropper: ^14.0.0
   sprintfacedetection: ^0.1.3

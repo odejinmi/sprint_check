@@ -11,13 +11,16 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
 
   @override
   Widget build(BuildContext context) {
-    return PopScope<Object?>(
+    return PopScope<dynamic>(
       canPop: false,
-      onPopInvokedWithResult: (bool didPop, Object? result) async {
+      onPopInvokedWithResult: (bool didPop, dynamic result) async {
         if (didPop) return;
         final bool shouldPop = await _onWillPop();
         if (shouldPop && context.mounted) {
-          Navigator.of(context).pop(getPopReturnValue());
+          final navigator = Navigator.of(context);
+          if (navigator.canPop()) {
+            navigator.pop(getPopReturnValue());
+          }
         }
       },
       child: buildChild(context),
@@ -152,7 +155,10 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
     bool close = await _onWillPop();
     if (!mounted) return;
     if (close) {
-      Navigator.of(context).pop(getPopReturnValue());
+      final navigator = Navigator.of(context);
+      if (navigator.canPop()) {
+        navigator.pop(getPopReturnValue());
+      }
     }
   }
 

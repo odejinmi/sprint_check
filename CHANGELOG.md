@@ -97,3 +97,8 @@
 * Updated dependency constraints (`sprintfacedetection`, `flutter_face_api`, `permission_handler`)
 * General stability and performance fixes
 
+## 0.2.6
+* Fixed Firebase/Crashlytics error and improved error handling
+* Improved PopScope navigation and bottom sheet cancellation flow
+* Bug fixes and general performance improvements
+
