@@ -355,8 +355,9 @@ class _IdcardpageState extends State<Idcardpage> {
                 InkWell(
                   onTap: () async {
                     File file = File(idcardinfo!.faceImagePath!);
+                    final bytes = await file.readAsBytes();
                     widget.onResponse({
-                      "bvnimage": base64Encode(file.readAsBytesSync()),
+                      "bvnimage": base64Encode(bytes),
                       "number": idcardinfo!.idNumber,
                       "name": "${idcardinfo!.firstName} ${idcardinfo!.middleName} ${idcardinfo!.lastName}",
                       "procced": 2,

@@ -263,7 +263,9 @@ class _NewinputpageState extends State<Newinputpage> {
       options: Options(responseType: ResponseType.bytes),
     );
     if (response.statusCode == 200) {
-      Uint8List bytes = Uint8List.fromList(response.data!);
+      final List<int>? data = response.data;
+      if (data == null || data.isEmpty) return '';
+      final bytes = data is Uint8List ? data : Uint8List.fromList(data);
       return base64Encode(bytes);
     } else {
       throw Exception('Failed to load image');

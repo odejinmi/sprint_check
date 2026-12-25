@@ -102,3 +102,8 @@
 * Improved PopScope navigation and bottom sheet cancellation flow
 * Bug fixes and general performance improvements
 
+## 0.2.7
+* Resolved Android main thread stalls and ANR issues by making image and file byte operations asynchronous
+* Improved pop navigation type stability and modal sheet handling
+* Updated dependency bounds (`flutter_face_api`, `image`, `image_cropper`, `permission_handler`, `path_provider`)
+

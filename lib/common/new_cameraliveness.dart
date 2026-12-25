@@ -24,10 +24,8 @@ class NewCameraliveness {
       return 0;
     }
     try {
-      var encoded1 = base64Decode(image1);
-      var bytes1 = Uint8List.fromList(encoded1);
-      var encoded2 = base64Decode(image2);
-      var bytes2 = Uint8List.fromList(encoded2);
+      var bytes1 = base64Decode(image1);
+      var bytes2 = base64Decode(image2);
 
       if (bytes1.isEmpty || bytes2.isEmpty) {
         return 0;

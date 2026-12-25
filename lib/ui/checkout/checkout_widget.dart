@@ -77,7 +77,7 @@ class _CheckoutWidgetState extends BaseState<CheckoutWidget>
     if (response.status) {
       final navigator = Navigator.of(context);
       if (navigator.canPop()) {
-        navigator.pop(response);
+        navigator.pop<Object?>(response);
       }
     } else if (!response.status && response.confidenceLevel != null) {
       response.method = CheckoutMethod.selectable;
