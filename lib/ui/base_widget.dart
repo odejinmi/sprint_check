@@ -8,19 +8,17 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
   bool isProcessing = false;
   String confirmationMessage = 'Do you want to cancel payment?';
   bool alwaysPop = false;
+  bool _canPopNow = false;
 
   @override
   Widget build(BuildContext context) {
-    return PopScope<Object?>(
-      canPop: false,
-      onPopInvokedWithResult: (bool didPop, Object? result) async {
+    return PopScope<dynamic>(
+      canPop: _canPopNow,
+      onPopInvokedWithResult: (bool didPop, dynamic result) async {
         if (didPop) return;
         final bool shouldPop = await _onWillPop();
         if (shouldPop && context.mounted) {
-          final navigator = Navigator.of(context);
-          if (navigator.canPop()) {
-            navigator.pop<Object?>(getPopReturnValue());
-          }
+          popWithResult(getPopReturnValue());
         }
       },
       child: buildChild(context),
@@ -151,14 +149,26 @@ abstract class BaseState<T extends StatefulWidget> extends State<T> {
     return exit;
   }
 
+  void popWithResult(CheckoutResponse? result) {
+    if (!mounted) return;
+    setState(() {
+      _canPopNow = true;
+    });
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        final navigator = Navigator.of(context);
+        if (navigator.canPop()) {
+          navigator.pop(result);
+        }
+      }
+    });
+  }
+
   void onCancelPress() async {
     bool close = await _onWillPop();
     if (!mounted) return;
     if (close) {
-      final navigator = Navigator.of(context);
-      if (navigator.canPop()) {
-        navigator.pop<Object?>(getPopReturnValue());
-      }
+      popWithResult(getPopReturnValue());
     }
   }
 

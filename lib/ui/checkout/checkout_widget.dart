@@ -75,10 +75,7 @@ class _CheckoutWidgetState extends BaseState<CheckoutWidget>
     if (!mounted) return;
     showlogo = true;
     if (response.status) {
-      final navigator = Navigator.of(context);
-      if (navigator.canPop()) {
-        navigator.pop<Object?>(response);
-      }
+      popWithResult(response);
     } else if (!response.status && response.confidenceLevel != null) {
       response.method = CheckoutMethod.selectable;
       showlogo = false;
